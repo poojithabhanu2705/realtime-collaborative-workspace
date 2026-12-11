@@ -78,6 +78,3 @@ The system uses a **REST-first loading strategy** for reliability.
 3. Redis synchronizes events across server instances.
 4. Changes are debounced and persisted to MongoDB.
 
----
-
-&copy; 2026 collab.io - build the future of work
